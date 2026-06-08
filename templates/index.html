@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Customer System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>AI Customer Management</h1>
+
+<div class="form-box">
+    <input type="text" id="name" placeholder="Name">
+    <input type="number" id="age" placeholder="Age">
+    <input type="number" id="salary" placeholder="Salary">
+    <input type="number" id="spending" placeholder="Spending Score">
+
+    <button onclick="addCustomer()">Add Customer</button>
+</div>
+
+<h2>Customers</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Salary</th>
+            <th>Spending</th>
+            <th>Prediction</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
